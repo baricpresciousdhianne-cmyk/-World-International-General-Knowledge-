@@ -1,0 +1,11 @@
+{
+  "name": "WORLD KNOWLEDGE",
+  "short_name": "World Knowledge",
+  "description": "An offline-first learning library.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1224",
+  "theme_color": "#101a33",
+  "icons": []
+}
